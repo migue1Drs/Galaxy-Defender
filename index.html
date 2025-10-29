@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy Defender - Juego de Naves</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GALAXY DEFENDER</h1>
+            <p class="subtitle">Protege la Tierra de los meteoritos invasores</p>
+        </header>
+        
+        <div class="game-area">
+           
+            
+            <div class="canvas-container">
+                <canvas id="gameCanvas"></canvas>
+                
+                <div id="gameOver" class="game-over modal">
+                    <h2>¡JUEGO TERMINADO!</h2>
+                    <p>Tu puntuación final:</p>
+                    <div id="finalScore" class="final-score">0</div>
+                    <p id="newHighScore">¡Nueva mejor puntuación!</p>
+                    <button id="restartBtn">JUGAR DE NUEVO</button>
+                </div>
+
+                <div class="high-scores">
+                    <h3>MEJORES PUNTUACIONES</h3>
+                    <div id="scoresList" class="scores-list">    
+                    </div>
+                </div>
+
+                <div class="volume">
+                    <button id="volumeBtn"><img src="imgs/volume_up.svg" alt=""></button>
+                </div>
+
+                <div class="pause">
+                    <button id="pauseBtn"><img src="imgs/pause.svg" alt=""></button>
+                </div>
+
+                <div class="init">
+                    <button id="startBtn">Iniciar Juego</button>
+                </div>
+                
+                <div id="controls_pause">
+                        <div class="controls">
+                            <button id="restartNewBtn">REINICIAR JUEGO</button>
+                            <button id="resumeBtn">REANUDAR</button>
+                        </div>
+                </div>
+            </div>
+           
+        </div> 
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
